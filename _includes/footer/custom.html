@@ -1,0 +1,15 @@
+<script>
+  // Copy button at the end of any element with class "copy", e.g. {: .notice .copy}
+  document.querySelectorAll(".copy").forEach(function (el) {
+    var text = el.innerText.trim();
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "copy-btn";
+    btn.title = "Copy to clipboard";
+    btn.innerHTML = '<i class="far fa-copy"></i>';
+    btn.addEventListener("click", function () {
+      navigator.clipboard.writeText(text);
+    });
+    el.appendChild(btn);
+  });
+</script>

@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Jekyll serve",
+            "type": "node-terminal",
+            "request": "launch",
+            // Ruby lives in WSL; -lic loads ~/.bashrc so ~/gems/bin is on PATH
+            "command": "wsl -d Ubuntu-24.04 --cd \"${workspaceFolder}\" -- bash -lic \"bundle exec jekyll serve --force_polling\""
+        }
+    ]
+}
