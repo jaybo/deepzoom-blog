@@ -23,18 +23,33 @@ Animating the [Race to Alaska (R2AK)](https://r2ak.com){:target="_blank"} gave m
 </iframe>
 </div>
 
-Both can be created in Chat. Try:
+Both can be created in Chat. To create a popup:
 
 Create a popup at the center which reads "Send Whiskey!" with no close button.  Make it appear whenever the map center is within 5 nmi.
 {: .notice .copy}
 
-Or, assuming you've created "route 1":
+Popups can be either a "popup" format using plain text  with a line to the marked point, or can be full HTML.
+
+To create a polygon from a route named "route 1":
 
 Add a polygon to "route 1". Make it blue with 50% transparency.
 {: .notice .copy}
 
 Note that a polygon can only be created from a route which is **disabled** (i.e., it no longer participates in the timebase).
 
+
+## Routing in Chat <img src="/assets/images/claude-icon.png" style="height: 2em; vertical-align: middle; margin-left: 4px" />
+
+
+Chat can now reason more deeply about routes and trips.
+Here's a reasonably complex example:
+
+Divide the route to Bella Bella into 20 nMi long segments. Color each uniquely. 
+Make each new route start on the day following arrival at the previous segment at 9AM.  
+Then make all of the routes to Ketchikan start on the day following arrival at the last newly created route.
+{: .notice .copy}
+
+This vastly simpllifies creating and modifying complex routing scenarios.
 
 ## Time slider
 
