@@ -28,7 +28,7 @@ Both can be created in Chat. To create a popup:
 Create a popup at the center which reads "Send Whiskey!" with no close button.  Make it appear whenever the map center is within 5 nmi.
 {: .notice .copy}
 
-Popups can be either a "popup" format using plain text  with a line to the marked point, or can be full HTML.
+Popups can show a trip marker's text and image, HTML, or a small interactive app. By default, a line joins the popup to its marker.
 
 To create a polygon from a route named "route 1":
 
@@ -44,12 +44,12 @@ Note that a polygon can only be created from a route which is **disabled** (i.e.
 Chat can now reason more deeply about routes and trips.
 Here's a reasonably complex example:
 
-Divide the route to Bella Bella into 20 nMi long segments. Color each uniquely. 
-Make each new route start on the day following arrival at the previous segment at 9AM.  
+Divide the route to Bella Bella into 20 nmi long segments. Color each uniquely. 
+Start each new route at 9 AM on the day after the previous segment arrives.  
 Then make all of the routes to Ketchikan start on the day following arrival at the last newly created route.
 {: .notice .copy}
 
-This vastly simpllifies creating and modifying complex routing scenarios.
+This vastly simplifies creating and modifying complex routing scenarios.
 
 ## Time slider
 
@@ -59,7 +59,15 @@ After about 7000 redesign attempts, the time readout and time slider have a new 
 
 Wind, rain, and temperature data is now available back to 2023 for DeepZoom subscribers.
 
-### Other
+## Dragging script events (in v3.33.1)
+
+<img src="/assets/images/DragEvents.png" style="width: 50%; vertical-align: middle;" />
+
+Creating and editing scripts became much easier in this release.  When the Script dialog is visible, draggable markers (the black "2" and "4") are shown representing the collection of events active at that moment in time.  The number is the count of events active at that playback instant.  You can just drag the marker to reposition the collection (in time and along the route).  Drag one collection onto another to combine them.  
+
+Within the Script dialog, drag individual events up and down to alter the order of playback.  On wider screens, cut, copy, and paste buttons let you move selected event rows to different event blocks or between the "pre", "during", and "post" event lists.
+
+## Other
 
 - Each route now has a toggle on the Routes page which can be used to exclude the route from the overall trip length calculation.  This is handy when comparing two parallel routes so they don't both get summed into the trip total.
 - When adding a new route, the start time is set from the timeline position.  So move the timeline to the end to have the next route start after the last route in the trip. (Previously it was set to "right now", which was almost always wrong.)
