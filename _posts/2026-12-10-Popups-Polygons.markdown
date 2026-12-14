@@ -61,7 +61,7 @@ Wind, rain, and temperature data is now available back to 2023 for DeepZoom subs
 
 ## Dragging script events (in v3.33.1)
 
-<img src="/assets/images/DragEvents.png" style="width: 50%; vertical-align: middle;" />
+<img src="/assets/images/DragEvents.png" style="width: 90%; vertical-align: middle;" />
 
 Creating and editing scripts became much easier in this release.  When the Script dialog is visible, draggable markers (the black "2" and "4") are shown representing the collection of events active at that moment in time.  The number is the count of events active at that playback instant.  You can just drag the marker to reposition the collection (in time and along the route).  Drag one collection onto another to combine them.  
 
