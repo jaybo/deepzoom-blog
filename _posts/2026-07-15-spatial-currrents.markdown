@@ -12,7 +12,7 @@ og_image: /assets/images/VectorChart.png
 <iframe id="theIframeSpatialCurrents"
     loading="lazy"
     title="SpatialCurrents"
-    allow="clipboard-read; clipboard-write"
+    allow="geolocation; screen-wake-lock; web-share; clipboard-read; clipboard-write; fullscreen"
     src="{{ site.deepzoom_host }}/s/20260715-pdNbrnHXa8">
 </iframe>
 </div>

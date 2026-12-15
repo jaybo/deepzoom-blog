@@ -18,7 +18,7 @@ Animating the [Race to Alaska (R2AK)](https://r2ak.com){:target="_blank"} gave m
     loading="lazy"
     title="DeepZoom: R2AK"
     style="height: 90vh"
-    allow="clipboard-read; clipboard-write"
+    allow="geolocation; screen-wake-lock; web-share; clipboard-read; clipboard-write; fullscreen"
     src="{{ site.deepzoom_host }}/trip/a92q2rqz">
 </iframe>
 </div>

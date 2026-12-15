@@ -37,7 +37,7 @@ The goal here is to make sharing easier without the necessity of logging in, cre
 <iframe id="theCopyLinkframe"
     loading="lazy"
     title="DeepZoom embedded"
-    allow="clipboard-read; clipboard-write"
+    allow="geolocation; screen-wake-lock; web-share; clipboard-read; clipboard-write; fullscreen"
     src="{{ site.deepzoom_host }}/trip/pxv5bhd2">
 </iframe>
 </div>

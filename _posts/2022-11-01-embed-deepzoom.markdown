@@ -16,6 +16,7 @@ Here are some typical examples
     <iframe id="iFrame1"
         loading="lazy"
         title="DeepZoom embedded iFrame1"
+        allow="geolocation; screen-wake-lock; web-share; clipboard-read; clipboard-write; fullscreen"
         src="{{ site.deepzoom_host }}/trip/pxv5bhd2">
     </iframe>
 </div>
@@ -26,14 +27,14 @@ The HTML:
 <div style="margin-top: 20px">
     <iframe id="iFrame1"
         title="DeepZoom embedded iFrame1"
+        allow="geolocation; screen-wake-lock; web-share; clipboard-read; clipboard-write; fullscreen"
         style="display: block; width: calc(100% - clamp(8px, 18vw - 64px, 44px)); height: 85vh; max-height: 720px; border: 0; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3)"
         src="https://www.deepzoom.com/trip/pxv5bhd2">
     </iframe>
 </div>
 ```
 
-Notice that these are fully functional instances of DeepZoom,  not just a movie playing.  A few features are disabled by browser security when running in an iFrame such
-as all geolocation APIs.
+Notice that these are fully functional instances of DeepZoom,  not just a movie playing.  Browsers block GPS location, screen wake lock, sharing, clipboard and fullscreen inside an iFrame unless the `allow` attribute lists them, as above.
 
 ### Load a trip
 This is the most flexible means of specifying the location, zoom, layers, tab displayed, and virtually all of the settings in DeepZoom.
@@ -83,6 +84,7 @@ Hey, how do you get from Hoboken to Carnegie Hall?
 <iframe id="theIframe2"
     loading="lazy"
     title="DeepZoom embedded"
+    allow="geolocation; screen-wake-lock; web-share; clipboard-read; clipboard-write; fullscreen"
     src="{{ site.deepzoom_host }}/trip/4gawfsfg">
 </iframe>
 </div>

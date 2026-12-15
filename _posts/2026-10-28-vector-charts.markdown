@@ -84,7 +84,7 @@ The Pilot Charts layer in DeepZoom is an ideal tool for modeling this.  Here's m
     loading="lazy"
     title="DeepZoom: Oliver Widger's route"
     style="height: 90vh"
-    allow="clipboard-read; clipboard-write"
+    allow="geolocation; screen-wake-lock; web-share; clipboard-read; clipboard-write; fullscreen"
     src="{{ site.deepzoom_host }}/trip/c3v63et7">
 </iframe>
 </div>

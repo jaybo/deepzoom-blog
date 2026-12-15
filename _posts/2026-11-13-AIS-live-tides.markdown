@@ -46,7 +46,7 @@ Partly to visualize this phenomenon, but also to give visible confirmation of th
 <iframe id="theIframeLiveTides"
     loading="lazy"
     title="LiveTides"
-    allow="clipboard-read; clipboard-write"
+    allow="geolocation; screen-wake-lock; web-share; clipboard-read; clipboard-write; fullscreen"
     src="{{ site.deepzoom_host }}/trip/rx7wasn7">
 </iframe>
 </div>

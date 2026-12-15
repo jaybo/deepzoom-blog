@@ -11,7 +11,7 @@ draft: false
 <iframe id="theIframeCanadaTides"
     loading="lazy"
     title="DeepZoom Canada"
-    allow="clipboard-read; clipboard-write"
+    allow="geolocation; screen-wake-lock; web-share; clipboard-read; clipboard-write; fullscreen"
     src="{{ site.deepzoom_host }}/s/20260407-0ujdWAm9ZW">
 </iframe>
 </div>

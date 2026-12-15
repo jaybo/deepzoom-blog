@@ -10,7 +10,7 @@ og_image: /assets/images/radar.png
 <iframe id="theIframeRadar"
     loading="lazy"
     title="DeepZoom radar"
-    allow="clipboard-read; clipboard-write"
+    allow="geolocation; screen-wake-lock; web-share; clipboard-read; clipboard-write; fullscreen"
     src="{{ site.deepzoom_host }}/s/20260505-0ybL1FDpiH">
 </iframe>
 </div>
