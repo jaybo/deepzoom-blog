@@ -46,7 +46,7 @@ Here's a reasonably complex example:
 
 Divide the route to Bella Bella into 20 nmi long segments. Color each uniquely. 
 Start each new route at 9 AM on the day after the previous segment arrives.  
-Then make all of the routes to Ketchikan start on the day following arrival at the last newly created route.
+Then start all of the routes to Ketchikan on the day after the last new segment arrives.
 {: .notice .copy}
 
 This vastly simplifies creating and modifying complex routing scenarios.
@@ -59,13 +59,22 @@ After about 7000 redesign attempts, the time readout and time slider have a new 
 
 Wind, rain, and temperature data is now available back to 2023 for DeepZoom subscribers.
 
-## Dragging script events (in v3.33.1)
+## Dragging script events (v3.33.1)
 
 <img src="/assets/images/DragEvents.png" style="width: 90%; vertical-align: middle;" />
 
-Creating and editing scripts became much easier in this release.  When the Script dialog is visible, draggable markers (the black "2" and "4") are shown representing the collection of events active at that moment in time.  The number is the count of events active at that playback instant.  You can just drag the marker to reposition the collection (in time and along the route).  Drag one collection onto another to combine them.  
+Creating and editing scripts became much easier in this release.  When the Script dialog is visible, draggable markers (the black "2" and "4" above) show where events happen; the number is how many events are active at that moment.  You can just drag the marker to reposition the collection (in time and along the route).  Drag one collection onto another to combine them.  
 
 Within the Script dialog, drag individual events up and down to alter the order of playback.  On wider screens, cut, copy, and paste buttons let you move selected event rows to different event blocks or between the "pre", "during", and "post" event lists.
+
+## Startup URL parameters
+
+In addition to using a *trip*, *marker*, or *link* to specify initial conditions when starting DeepZoom, you can also use `www.deepzoom.com/state?`.  This lets you generate specific views dynamically, including an HTML popup.
+
+https://deepzoom.com/state?lat=47.68&lng=-122.41&zoom=13#pop_html=%3Cb%3EShilshole%20Bay%20Marina%3C%2Fb%3E%3Cbr%3EGuest%20moorage%20on%20G%20dock.%20Call%20ahead%20on%20VHF%2017.&pop_lat=47.6795&pop_lng=-122.4085&pop_width=240&pop_min_zoom=11&pop_radius_nmi=5&pop_close_button=true
+{: .notice .copy}
+
+Documentation: [https://deepzoom.com/doc/documents/Deep_Linking.html](https://deepzoom.com/doc/documents/Deep_Linking.html)
 
 ## Other
 
